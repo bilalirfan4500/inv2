@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+nlc_odt.db
+nlc_odt.db-shm
+nlc_odt.db-wal
+*.sqlite3
